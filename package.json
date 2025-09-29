@@ -1,0 +1,15 @@
+{
+  "name": "room-scheduling-system",
+  "version": "1.0.0",
+  "description": "Room and class scheduling system",
+  "scripts": {
+    "build": "postcss static/src/styles.css -o static/dist/styles.css",
+    "watch": "postcss static/src/styles.css -o static/dist/styles.css --watch"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.4.14",
+    "postcss": "^8.4.24",
+    "postcss-cli": "^10.1.0",
+    "tailwindcss": "^3.3.2"
+  }
+}
